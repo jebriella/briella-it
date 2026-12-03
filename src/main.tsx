@@ -3,10 +3,9 @@ import { createRoot } from 'react-dom/client'
 import './styles.css'
 
 const services = [
-  'Software development',
-  'Software architecture',
   'Product development',
-  'Project management',
+  'Product owner',
+  'Software development and architecture',
 ]
 
 function App() {
